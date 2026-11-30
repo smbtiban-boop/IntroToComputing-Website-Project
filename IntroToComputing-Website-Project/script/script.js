@@ -1,4 +1,3 @@
-// localStorage helpers (wrapped so the site still works if storage is blocked)
 function store(key, value) {
     try { localStorage.setItem(key, typeof value === "string" ? value : JSON.stringify(value)); } catch (err) {}
 }
@@ -7,7 +6,6 @@ function load(key) {
     try { return localStorage.getItem(key); } catch (err) { return null; }
 }
 
-// Challenge #11: Tabs
 function openTab(evt, name) {
     var i, content = document.getElementsByClassName("tabcontent"),
         links = document.getElementsByClassName("tablink");
@@ -17,7 +15,6 @@ function openTab(evt, name) {
     evt.currentTarget.className += " active";
 }
 
-// Challenge #11: Modal box
 function openModal() {
     document.getElementById("p-name").value = document.getElementById("profileName").textContent;
     var y = document.getElementById("profileYear").textContent,
@@ -30,7 +27,6 @@ function openModal() {
 function closeModal() { document.getElementById("modal").style.display = "none"; }
 window.onclick = function(e) { if (e.target == document.getElementById("modal")) { closeModal(); } };
 
-// Challenge #11: Collapsible
 var coll = document.getElementsByClassName("collapsible");
 for (var c = 0; c < coll.length; c++) {
     coll[c].addEventListener("click", function() {
@@ -39,14 +35,12 @@ for (var c = 0; c < coll.length; c++) {
     });
 }
 
-// Challenge #11: Progress bar
 window.addEventListener("load", function() {
     var bar = document.getElementById("bar");
     bar.style.width = "60%";
     bar.innerHTML = "60%";
 });
 
-// Challenge #12: Toggle dark mode and theme buttons
 function updateDarkLabel() {
     document.getElementById("darkBtn").innerHTML =
         document.body.classList.contains("dark") ? "Light mode" : "Dark mode";
@@ -66,7 +60,6 @@ function setTheme(name) {
     store("mycampus_theme", name);
 }
 
-// Challenge #12: Filter table
 function filterTable() {
     var filter = document.getElementById("search").value.toUpperCase();
     var rows = document.getElementById("gradesTable").tBodies[0].rows;
@@ -75,7 +68,6 @@ function filterTable() {
     }
 }
 
-// Challenge #12: Sort table
 function sortTable(n) {
     var table = document.getElementById("gradesTable"),
         body = table.tBodies[0];
@@ -94,17 +86,14 @@ function sortTable(n) {
     table.setAttribute("data-dir", asc ? "asc" : "desc");
 }
 
-// Challenge #12: Close alert
 function closeAlert() { document.getElementById("alert").style.display = "none"; }
 
-// Challenge #12: Back to top button
 window.onscroll = function() {
     document.getElementById("topBtn").style.display = window.scrollY > 100 ? "block" : "none";
 };
 
 function goTop() { window.scrollTo({ top: 0, behavior: "smooth" }); }
 
-// Menu navigation: show only the section that was clicked
 function showSection() {
     var id = location.hash.replace("#", ""),
         i, found = false;
@@ -124,7 +113,6 @@ document.body.className += " js";
 window.addEventListener("hashchange", showSection);
 showSection();
 
-// Add a subject (Grades form) and refresh the Dashboard numbers
 function updateDashboard() {
     var rows = document.getElementById("gradesTable").tBodies[0].rows,
         credits = 0,
@@ -169,7 +157,6 @@ function addSubject() {
 }
 
 
-// ===== Saving with localStorage =====
 function saveSubjects() {
     var rows = document.getElementById("gradesTable").tBodies[0].rows,
         list = [];
