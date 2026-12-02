@@ -31,6 +31,7 @@
 <body>
 
     <div id="topbar">
+        <div class="topbrand">MyCampus</div>
         <div class="dropdown">
             <button type="button" class="btn small">Quick links &#9662;</button>
             <div class="dropdown-content">
@@ -45,24 +46,12 @@
     <div id="page">
 
         <div id="sidebar">
-            <div class="brand">MyCampus</div>
+            <div class="brand">Menu</div>
             <div class="who">Mosallama B. Tiban</div>
             <ul id="nav-list">
-                <li><a href="#home" class="active"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                <li><a href="#dashboard" class="active"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16"
                                 height="16" viewBox="0 0 24 24" fill="#ffffff">
                                 <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z" />
-                            </svg></span><span>Home</span></a></li>
-                <li><a href="#profile"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                                viewBox="0 0 24 24" fill="#ffffff">
-                                <circle cx="12" cy="8" r="4.5" />
-                                <path d="M3.5 21c0-4.7 3.8-7.5 8.5-7.5s8.5 2.8 8.5 7.5z" />
-                            </svg></span><span>Profile</span></a></li>
-                <li><a href="#dashboard"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16"
-                                height="16" viewBox="0 0 24 24" fill="#ffffff">
-                                <rect x="3" y="3" width="8" height="8" rx="1.5" />
-                                <rect x="13" y="3" width="8" height="8" rx="1.5" />
-                                <rect x="3" y="13" width="8" height="8" rx="1.5" />
-                                <rect x="13" y="13" width="8" height="8" rx="1.5" />
                             </svg></span><span>Dashboard</span></a></li>
                 <li><a href="#grades"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                                 viewBox="0 0 24 24" fill="#ffffff">
@@ -78,6 +67,11 @@
                                 viewBox="0 0 24 24" fill="#ffffff">
                                 <path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="#fff" stroke-width="2" />
                             </svg></span><span>Contact</span></a></li>
+                <li><a href="#profile"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                viewBox="0 0 24 24" fill="#ffffff">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" />
+                            </svg></span><span>Profile</span></a></li>
                 <li><a href="#theme"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                                 viewBox="0 0 24 24" fill="#ffffff">
                                 <circle cx="12" cy="12" r="8.5" fill="none" stroke="#ffffff" stroke-width="2.5" />
@@ -93,48 +87,12 @@
                     <span class="closebtn" onclick="closeAlert()">&#215;</span>
                     <strong>Reminder:</strong> Your changes are saved in this browser.
                 </div>
-
-                <div id="home" class="section">
+                <div id="dashboard" class="section">
+                    <h1>Dashboard</h1>
                     <div class="hero">
                         <h1>Welcome back, <span class="highlight">Mosallama</span>!</h1>
                         <p>MyCampus keeps your academic information in one simple place.</p>
                     </div>
-
-                    <img id="banner" src="images/banner.png" alt="MyCampus banner" />
-                    <div class="panel">
-                        <h2>What you can do here</h2>
-                        <ul>
-                            <li>Update your details in <a href="#profile">Profile</a>.</li>
-                            <li>See your GPA, credits, and classes in <a href="#dashboard">Dashboard</a>.</li>
-                            <li>Add, edit, or delete subjects in <a href="#grades">Grades</a>.</li>
-                            <li>Watch videos in <a href="#media">Media</a> or send a message in <a href="#contact">Contact</a>.</li>
-                        </ul>
-                        <p class="note">Your changes are saved in this browser on this device.</p>
-                        <p style="color: #6f4fc0; font-weight: bold;">Inline CSS example: this line uses the style attribute.
-                        </p>
-                    </div>
-                </div>
-
-                <div id="profile" class="section">
-                    <h1>Profile</h1>
-                    <div class="panel">
-                        <h2 id="profileName">Mosallama B. Tiban</h2>
-                        <p>BS Computer Science</p>
-                        <dl>
-                            <dt>University</dt>
-                            <dd>University of Southern Mindanao</dd>
-                            <dt>Year level</dt>
-                            <dd id="profileYear">-</dd>
-                            <dt>Email</dt>
-                            <dd id="profileEmail">-</dd>
-                        </dl>
-
-                        <button type="button" class="btn" onclick="openModal()">Edit profile</button>
-                    </div>
-                </div>
-
-                <div id="dashboard" class="section">
-                    <h1>Dashboard</h1>
                     <div class="cards">
                         <div class="card">
                             <div class="label">GPA (1.00 is highest)</div>
@@ -277,6 +235,24 @@
                                 <input class="btn" type="submit" value="Send message" />
                             </div>
                         </form>
+                    </div>
+                </div>
+
+                <div id="profile" class="section">
+                    <h1>Profile</h1>
+                    <div class="panel">
+                        <h2 id="profileName">Mosallama B. Tiban</h2>
+                        <p>BS Computer Science</p>
+                        <dl>
+                            <dt>University</dt>
+                            <dd>University of Southern Mindanao</dd>
+                            <dt>Year level</dt>
+                            <dd id="profileYear">-</dd>
+                            <dt>Email</dt>
+                            <dd id="profileEmail">-</dd>
+                        </dl>
+
+                        <button type="button" class="btn" onclick="openModal()">Edit profile</button>
                     </div>
                 </div>
 

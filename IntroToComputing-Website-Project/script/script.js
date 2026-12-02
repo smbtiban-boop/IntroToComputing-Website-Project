@@ -100,7 +100,7 @@ function showSection() {
     var sections = document.getElementsByClassName("section");
     var links = document.querySelectorAll("#nav-list a");
     for (i = 0; i < sections.length; i++) { if (sections[i].id === id) { found = true; } }
-    if (!found) { id = "home"; }
+    if (!found) { id = "dashboard"; }
     for (i = 0; i < sections.length; i++) {
         sections[i].className = "section" + (sections[i].id === id ? " visible" : "");
     }
